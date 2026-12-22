@@ -1,4 +1,4 @@
-import OtsukiCover.Cuts
+import BicliqueCover.Cuts
 
 /-!
 # 路についての一般の補題
@@ -12,7 +12,7 @@ import OtsukiCover.Cuts
 
 set_option linter.unusedSectionVars false
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 namespace Gm
 
@@ -226,4 +226,4 @@ theorem exists_maximal {K : Pair α β} (hK : IsBiclique E K) :
 
 end Gm
 
-end OtsukiCover
+end BicliqueCover

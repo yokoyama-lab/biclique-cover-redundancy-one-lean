@@ -8,7 +8,7 @@ Lean 4 (Mathlib) proofs accompanying the letter
 
 ## 論文の主張と Lean の定理
 
-定理はどれも名前空間 `OtsukiCover` の中にある．
+定理はどれも名前空間 `BicliqueCover` の中にある．
 
 | 論文 | Lean の定理 | ファイル |
 |---|---|---|
@@ -42,7 +42,7 @@ lake exe cache get
 lake build
 ```
 
-`OtsukiCover/Axioms.lean` が，上の表の定理が使う公理をビルドのログに出力する．使う公理は `propext`，`Classical.choice`，`Quot.sound` だけである．`sorry`，`native_decide`，独自の `axiom` は使っていない．
+`BicliqueCover/Axioms.lean` が，上の表の定理が使う公理をビルドのログに出力する．使う公理は `propext`，`Classical.choice`，`Quot.sound` だけである．`sorry`，`native_decide`，独自の `axiom` は使っていない．
 
 ## 生成AIの利用
 

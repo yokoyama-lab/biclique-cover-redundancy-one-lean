@@ -1,5 +1,5 @@
-import OtsukiCover.RedundancyCompute
-import OtsukiCover.Upper
+import BicliqueCover.RedundancyCompute
+import BicliqueCover.Upper
 
 /-!
 # `R(B)` の定義の検算（具体例）
@@ -19,9 +19,9 @@ set_option synthInstance.maxHeartbeats 400000
 set_option synthInstance.maxSize 4096
 set_option maxRecDepth 100000
 
-namespace OtsukiCover.RedundancyTest
+namespace BicliqueCover.RedundancyTest
 
-open OtsukiCover OtsukiCover.Gm LT RT
+open BicliqueCover BicliqueCover.Gm LT RT
 
 /-! ### ドミノ 1 個（`G` = 頂点 1 個、弧なし） -/
 
@@ -127,4 +127,4 @@ theorem kyo_R : R Ekyo = 1 := by
   rw [R_eq_Rcomp kyo_ks kyo_ok]
   decide +kernel
 
-end OtsukiCover.RedundancyTest
+end BicliqueCover.RedundancyTest

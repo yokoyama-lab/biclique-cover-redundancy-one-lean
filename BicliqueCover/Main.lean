@@ -1,9 +1,9 @@
-import OtsukiCover.Upper
-import OtsukiCover.Lower
+import BicliqueCover.Upper
+import BicliqueCover.Lower
 
 /-! 主定理: 最小辺被覆数 = `2n + τ(G)`。 -/
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 variable {n : ℕ} {arc : Fin n → Fin n → Prop}
 
@@ -36,4 +36,4 @@ theorem beta_eq (ho : Oriented arc) (h3 : NoTriangle arc) (h4 : NoSquare arc) :
   obtain ⟨t, ht⟩ := exists_vcNumber (arc := arc)
   rw [(coverNumber_eq ho h3 h4 ht).csInf_eq, ht.csInf_eq]
 
-end OtsukiCover
+end BicliqueCover

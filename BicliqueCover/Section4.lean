@@ -1,5 +1,5 @@
-import OtsukiCover.Subdivision
-import OtsukiCover.Contains
+import BicliqueCover.Subdivision
+import BicliqueCover.Contains
 
 /-!
 # 研究速報 第 4 節: 補題 2 の前半、系 1、系 1 の後の注意
@@ -31,7 +31,7 @@ import OtsukiCover.Contains
 
 set_option linter.unusedSectionVars false
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 namespace Letter
 
@@ -490,4 +490,4 @@ end Kyo
 
 end Letter
 
-end OtsukiCover
+end BicliqueCover

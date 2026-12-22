@@ -8,7 +8,7 @@ import Mathlib
 弧 `i → j` ごとに辺 `a_i b_j` を足した二部グラフを `Edge arc` とする。
 -/
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 /-- 左側の 3 種（Python 検査の順序 a,d,z）。 -/
 inductive LT
@@ -75,4 +75,4 @@ def IsVCNumber (t : ℕ) : Prop := IsLeast {k | ∃ S, IsVC arc S ∧ S.card = k
 /-- 最小辺被覆数（二部クリーク数）が `β`。 -/
 def IsCoverNumber (β : ℕ) : Prop := IsLeast {k | ∃ F, IsCover arc F ∧ F.card = k} β
 
-end OtsukiCover
+end BicliqueCover

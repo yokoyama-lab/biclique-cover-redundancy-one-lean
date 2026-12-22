@@ -1,4 +1,4 @@
-import OtsukiCover.Cuts
+import BicliqueCover.Cuts
 
 /-!
 # 研究速報 第 3 節: 定理 1 の前半と、その後の考察
@@ -22,7 +22,7 @@ import OtsukiCover.Cuts
 set_option linter.unusedSectionVars false
 set_option maxRecDepth 100000
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 namespace Letter
 
@@ -284,4 +284,4 @@ theorem theorem1_counterexample : R Ekyo = 1 ∧ minCut Ekyo = 4 ∧ minCover Ek
 
 end Letter
 
-end OtsukiCover
+end BicliqueCover

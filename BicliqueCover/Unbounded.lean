@@ -1,4 +1,4 @@
-import OtsukiCover.Cuts
+import BicliqueCover.Cuts
 
 /-!
 # 研究速報の定理 1「最小カットと最小被覆の差は `R(B) = 1` で非有界」
@@ -23,7 +23,7 @@ import OtsukiCover.Cuts
 
 set_option linter.unusedSectionVars false
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 namespace Unbounded
 
@@ -863,4 +863,4 @@ theorem gap_unbounded_connected (N : ℕ) :
 
 end Unbounded
 
-end OtsukiCover
+end BicliqueCover

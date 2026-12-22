@@ -1,4 +1,4 @@
-import OtsukiCover.Defs
+import BicliqueCover.Defs
 
 /-! 下界: 任意の辺被覆 `F` から頂点被覆 `S` で `2n + |S| ≤ |F|` となるものを作る。
 
@@ -10,7 +10,7 @@ import OtsukiCover.Defs
   長さ 4 の閉路が無いので、ある 1 頂点 `p` に全ての弧が接続する。
 -/
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 open LT RT
 
@@ -224,4 +224,4 @@ theorem lower_bound (ho : Oriented arc) (h3 : NoTriangle arc) (h4 : NoSquare arc
     have hS := Finset.card_union_le T (P.biUnion g)
     omega
 
-end OtsukiCover
+end BicliqueCover

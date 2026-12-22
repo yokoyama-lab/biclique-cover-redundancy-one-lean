@@ -1,8 +1,8 @@
-import OtsukiCover.Defs
+import BicliqueCover.Defs
 
 /-! 上界: 頂点被覆 `S` から大きさ `2n + |S|` 以下の辺被覆を作る。 -/
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 open LT RT
 
@@ -116,4 +116,4 @@ theorem upperFamily_isCover (S : Finset (Fin n)) (hS : IsVC arc S) :
       · exact ⟨starA arc i, memA i hi, by simp [starA, Edge, harc]⟩
       · exact ⟨starB arc j, memB j hj, by simp [starB, Edge, harc]⟩
 
-end OtsukiCover
+end BicliqueCover

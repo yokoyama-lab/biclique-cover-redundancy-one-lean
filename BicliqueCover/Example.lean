@@ -1,8 +1,8 @@
-import OtsukiCover.Main
+import BicliqueCover.Main
 
 /-! 具体例: 道 0 - 1 - 2（向き 0→1→2）。τ = 1 なので答えは 2·3 + 1 = 7。 -/
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 /-- 道 0→1→2 の向き付け。 -/
 def pathArc (i j : Fin 3) : Prop := (i = 0 ∧ j = 1) ∨ (i = 1 ∧ j = 2)
@@ -28,4 +28,4 @@ theorem pathArc_vcNumber : IsVCNumber pathArc 1 := by
 example : IsCoverNumber pathArc 7 :=
   coverNumber_eq pathArc_oriented pathArc_noTriangle pathArc_noSquare pathArc_vcNumber
 
-end OtsukiCover
+end BicliqueCover

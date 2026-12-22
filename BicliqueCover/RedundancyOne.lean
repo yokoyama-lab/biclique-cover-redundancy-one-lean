@@ -1,12 +1,12 @@
-import OtsukiCover.Redundancy
-import OtsukiCover.Structure
-import OtsukiCover.Example
+import BicliqueCover.Redundancy
+import BicliqueCover.Structure
+import BicliqueCover.Example
 
 /-!
 # 帰着のグラフ `B` の冗長パラメータは 1（研究速報 定理 2 の `R(B) = 1`）
 
 `G`（向き付け `arc`）が長さ 3・4 の閉路を持たないとき、`B = Edge arc` の
-修正ガロア束 `Gm(B)`（大月・平田 2015 の原文の定義、`OtsukiCover.Gm`）で
+修正ガロア束 `Gm(B)`（大月・平田 2015 の原文の定義、`BicliqueCover.Gm`）で
 
 * 星から星への路の数 `|P(i, j)|` は、非辺で 0、中心辺 `z_i c_i` で 2、他の辺で 1
   （`pathCount_domino`）、
@@ -18,7 +18,7 @@ import OtsukiCover.Example
 
 set_option linter.unusedSectionVars false
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 open LT RT Gm
 
@@ -355,4 +355,4 @@ theorem R_eq_one (ho : Oriented arc) (h3 : NoTriangle arc) (h4 : NoSquare arc) (
 theorem pathArc_R [DecidableRel (Edge pathArc)] : Gm.R (Edge pathArc) = 1 :=
   R_eq_one pathArc_oriented pathArc_noTriangle pathArc_noSquare (by norm_num)
 
-end OtsukiCover
+end BicliqueCover

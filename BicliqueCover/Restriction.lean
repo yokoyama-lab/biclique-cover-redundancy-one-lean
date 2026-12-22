@@ -1,4 +1,4 @@
-import OtsukiCover.PathLemmas
+import BicliqueCover.PathLemmas
 
 /-!
 # 路重複数 `R` は誘導部分グラフに移っても増えない
@@ -17,7 +17,7 @@ import OtsukiCover.PathLemmas
 
 set_option linter.unusedSectionVars false
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 namespace Gm
 
@@ -760,4 +760,4 @@ end Induced
 
 end Gm
 
-end OtsukiCover
+end BicliqueCover

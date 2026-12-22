@@ -1,4 +1,4 @@
-import OtsukiCover.Redundancy
+import BicliqueCover.Redundancy
 
 /-!
 # `R(B)` を `K_s(B)` の列挙から計算する（具体例の検算用）
@@ -13,7 +13,7 @@ import OtsukiCover.Redundancy
 
 set_option linter.unusedSectionVars false
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 namespace Gm
 
@@ -120,4 +120,4 @@ theorem R_eq_Rcomp {ks : Finset (Pair α β)} (hks : ∀ K, InKs E K ↔ K ∈ k
 
 end Gm
 
-end OtsukiCover
+end BicliqueCover

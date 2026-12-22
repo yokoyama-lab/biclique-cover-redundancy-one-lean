@@ -1,6 +1,6 @@
-import OtsukiCover.Subdivision
-import OtsukiCover.Restriction
-import OtsukiCover.Section4
+import BicliqueCover.Subdivision
+import BicliqueCover.Restriction
+import BicliqueCover.Section4
 
 /-!
 # 研究速報 定理 2: `R(B) = 1` に制限した最小二部クリーク辺被覆の NP 困難性
@@ -36,7 +36,7 @@ Mathlib には多項式時間の多対一帰着と NP 困難性の枠組みが�
 
 set_option linter.unusedSectionVars false
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 namespace LetterNP
 
@@ -328,4 +328,4 @@ theorem np_hard_cor1 (fw : Framework) (hVC : fw.NPHard VC) (hpoly : fw.PolyTime 
 
 end LetterNP
 
-end OtsukiCover
+end BicliqueCover

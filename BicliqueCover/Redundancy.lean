@@ -26,7 +26,7 @@ set_option linter.unusedSectionVars false
 
 open scoped Function
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 namespace Gm
 
@@ -475,4 +475,4 @@ lemma ncard_pathsTo (y : β) (hfin : ∀ x, (paths E x y).Finite) :
 
 end Gm
 
-end OtsukiCover
+end BicliqueCover

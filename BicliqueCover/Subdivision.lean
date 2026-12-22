@@ -1,5 +1,5 @@
-import OtsukiCover.Main
-import OtsukiCover.RedundancyOne
+import BicliqueCover.Main
+import BicliqueCover.RedundancyOne
 
 /-!
 # 細分 `G'`: 各辺を長さ 3 の道に置き換える（研究速報 定理 2 の前処理）
@@ -19,7 +19,7 @@ import OtsukiCover.RedundancyOne
 
 set_option linter.unusedSectionVars false
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 namespace Subdiv
 
@@ -397,4 +397,4 @@ theorem subdiv_R_eq_one (ho : Oriented arc) (hn : 0 < n)
 
 end Subdiv
 
-end OtsukiCover
+end BicliqueCover

@@ -1,4 +1,4 @@
-import OtsukiCover.RedundancyTest
+import BicliqueCover.RedundancyTest
 
 /-!
 # 誘導部分グラフとして含むこと
@@ -7,7 +7,7 @@ import OtsukiCover.RedundancyTest
 `Contains P E` と `ContainsEither P E` は行列 `P` の二部グラフを、誘導部分グラフとして含むことを表す。
 -/
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 namespace Gm
 
@@ -67,4 +67,4 @@ end Contains
 
 end Gm
 
-end OtsukiCover
+end BicliqueCover

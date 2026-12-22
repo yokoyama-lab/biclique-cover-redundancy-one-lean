@@ -1,4 +1,4 @@
-import OtsukiCover.RedundancyTest
+import BicliqueCover.RedundancyTest
 
 /-!
 # カットと被覆: 大月・平田 2015 の Theorem 4 の反例と、`R(B) = 0` の場合
@@ -20,7 +20,7 @@ import OtsukiCover.RedundancyTest
 
 set_option linter.unusedSectionVars false
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 namespace Gm
 
@@ -263,7 +263,7 @@ end Gm
 
 namespace Theorem4Test
 
-open OtsukiCover OtsukiCover.Gm OtsukiCover.RedundancyTest
+open BicliqueCover BicliqueCover.Gm BicliqueCover.RedundancyTest
 
 /-! ### 4×4 の反例（`R = 1`）: 大きさ 3 の最小被覆がカットでない -/
 
@@ -385,4 +385,4 @@ theorem k22_cut : IsCut E22 {({0, 1}, {0, 1})} :=
 
 end Theorem4Test
 
-end OtsukiCover
+end BicliqueCover

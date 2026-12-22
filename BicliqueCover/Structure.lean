@@ -1,8 +1,8 @@
-import OtsukiCover.Upper
+import BicliqueCover.Upper
 
 /-! 次の目標: 両側 2 頂点以上の二部クリークは、ある `K_i` か `L_i` に含まれる（R(B)=1 の土台）。 -/
 
-namespace OtsukiCover
+namespace BicliqueCover
 
 open LT RT
 
@@ -115,4 +115,4 @@ theorem big_biclique_in_domino (ho : Oriented arc) (h3 : NoTriangle arc) (h4 : N
       simp only [Finset.mem_insert, Finset.mem_singleton] at this
       rcases this with rfl | rfl <;> simp [bicL]
 
-end OtsukiCover
+end BicliqueCover

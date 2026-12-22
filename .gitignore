@@ -1,0 +1,6 @@
+.lake/
+REQUEST.md
+CLAUDE.md
+AGENTS.md
+*.olean
+__pycache__/

@@ -47,3 +47,7 @@ lake build
 ## 生成AIの利用
 
 証明の作成には生成AI（Anthropic 社の Claude Code）の支援を受けた．内容の責任は著者が負う．
+
+## ライセンス
+
+Copyright 2026 Tetsuo Yokoyama. [Apache License 2.0](LICENSE) で公開する．
